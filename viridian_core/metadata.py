@@ -90,6 +90,7 @@ FinalResultErrorFlag = {
     FinalResultCode.BLOB_DUPLICATED_IN_DB: "Yes",
     FinalResultCode.BLOB_DUPLICATED_IN_EVENTS: "Yes",
     FinalResultCode.BLOB_MALFORMED_NAME: "Yes",
+    FinalResultCode.BOTH_FILE_SIZE_AND_CHECKSUM_NOT_MATCH: "Yes",
 }
 
 
@@ -157,6 +158,7 @@ class FixityType(enum.Enum):
     PRELOAD = 0
     BLOB_EVENT = 1
     BAU = 2
+    AGG = 3
 
 
 class FixityEntityType(enum.Enum):
